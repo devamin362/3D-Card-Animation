@@ -1,0 +1,95 @@
+.container{
+    width: 100%;
+    height: 90vh;
+    align-items: center;
+    justify-content: center;
+    background:linear-gradient(160deg,rgb(45, 3, 112),rgb(94, 161, 6),rgb(124, 6, 6)) ;
+    padding-top: 5%;
+}
+.container h1{
+    text-align: center;
+    color: #fff;
+    font-family: system-ui, 'Segoe UI',  'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.container_card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+    margin-top: 15%;
+}
+.card{
+    position: relative;
+    width: 10rem;
+    height: 15rem;
+}
+.card_side{
+    width:10rem;
+    height: 15rem;
+    position: absolute;
+    left: 0;
+    top: 0;
+    transition: 1s;
+    backface-visibility: hidden;
+
+}
+.card_side--front{
+    z-index: 2;
+}
+.card:hover .card_side--front{
+    transform: rotateY(180deg);
+}
+.card_side--front1{
+    z-index: 2;
+}
+.card1:hover .card_side--front1{
+    transform: rotateY(180deg);
+}
+.card_side img{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+}
+
+.card_side--Back{
+    transform: rotateY(180deg);
+}
+.card:hover .card_side--Back{
+    transform: rotateY(0deg);
+}
+
+.card1{
+    position: relative;
+    width: 10rem;
+    height: 15rem;
+
+}
+.card_side1{
+    width: 10rem;
+    height: 15rem;
+    position: absolute;
+    left: 0;
+    top: 0;
+    transition: 1s;
+    backface-visibility: hidden;
+}
+.card_side--Back1{
+    transform: rotateY(180deg);
+}
+.card1:hover .card_side--Back1{
+    transform: rotateY(0deg);
+}
+.card_side1 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+}
+
+
+
+
+
+
+
+
+
